@@ -1,0 +1,1 @@
+import{o as e}from"./seq.BPznuau7.js";document.querySelectorAll(`[data-learning]`).forEach(t=>{if(e()){t.dataset.drawn=`true`;return}let n=new IntersectionObserver(([e])=>{e.isIntersecting&&(t.dataset.drawn=`true`,n.disconnect())},{threshold:.25});n.observe(t)});
